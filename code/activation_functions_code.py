@@ -38,6 +38,7 @@ def train(act, X, y, hidden=(32,)*6, lr=0.1, epochs=3000, seed=1):
             W[i] -= lr*gW; b[i] -= lr*gb
     return W, b, losses
 
+
 if __name__ == "__main__":
     X, y = spirals()
     for name in acts:
